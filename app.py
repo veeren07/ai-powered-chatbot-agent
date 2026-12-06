@@ -1,6 +1,6 @@
 """
 app.py - Streamlit Chatbot Interface for PDF Question Answering with RAG
-
+app.py - Streamlit Chatbot Interface for PDF Question Answering with RAG to relavant information
 End-to-End Workflow:
 PDF -> Extract Text -> Chunk -> Embed -> Vector Store -> Retrieve Relevant Chunks -> Context + Question -> LLM -> Answer -> Streamlit Chat UI
 """
