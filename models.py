@@ -1,4 +1,5 @@
 """
+Added grok API key and model
 models - One place that decides which model we talk to
 
 Every lab imports get_model() from here, so no lab hard-codes a provider.
